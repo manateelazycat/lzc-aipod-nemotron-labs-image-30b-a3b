@@ -1,4 +1,3 @@
-# Replace the local screenshot paths with actual files, or use screenshot_pc_paths and screenshot_mobile_paths to reference uploaded screenshots.
 package: cloud.lazycat.aipod.nemotron-labs-image-30b-a3b
 primary_language: zh
 kind_ids: ''
@@ -7,11 +6,11 @@ locales:
   zh:
     id: 0
     name: Nemotron-Labs-Image-30B-A3B
-    brief: 在 AGX Thor T5000 与 AGX Orin 64GB 上通过 vLLM 本地生成高质量图像
-    description: 在 AGX Thor T5000 与 AGX Orin 64GB 上通过 vLLM 本地生成高质量图像
-    keywords: ''
-    source: ''
-    source_author: AI Pod
+    brief: 在 AGX Thor T5000 与 AGX Orin 64GB 上本地运行的高质量图像生成模型
+    description: "NVIDIA Nemotron-Labs-Image-30B-A3B 本地自回归图像生成服务，支持 AGX Thor T5000 与 AGX Orin 64GB。\n\nThor T5000（sm_110a）：1024×1024 生图 86.72s/张（48.25 tok/s，较基线加速 2.16x），采用在线 FP8_PER_CHANNEL + Thor FP8 lm_head + L24SQViT cuDNN SDPA，峰值 UMA 76.70 GiB。\n\nAGX Orin 64GB（sm_87）：1024×1024 生图 108.08s/张（38.77 tok/s，较基线加速 4.00x），采用在线 FP8 + Marlin W8A16 + 进程内 EngineCore，峰值 UMA 44.61 GiB。"
+    keywords: Nemotron, NVIDIA, Image Generation, vLLM, AGX Thor, AGX Orin
+    source: https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
+    source_author: NVIDIA
     support_pc: true
     support_mobile: true
     pc_screenshots:
@@ -24,11 +23,11 @@ locales:
   en:
     id: 0
     name: Nemotron-Labs-Image-30B-A3B
-    brief: Local autoregressive image generation on AGX Thor T5000 and AGX Orin 64GB via vLLM
-    description: Local autoregressive image generation on AGX Thor T5000 and AGX Orin 64GB via vLLM
-    keywords: ''
-    source: ''
-    source_author: AI Pod
+    brief: Local autoregressive image generation on AGX Thor T5000 and AGX Orin 64GB
+    description: "Local NVIDIA Nemotron-Labs-Image-30B-A3B autoregressive image generation service supporting AGX Thor T5000 and AGX Orin 64GB.\n\nThor T5000 (sm_110a): 1024x1024 in 86.72s/img (48.25 tok/s, 2.16x vs baseline) with online FP8_PER_CHANNEL, Thor FP8 lm_head, and L24SQViT cuDNN SDPA (76.70 GiB peak UMA).\n\nAGX Orin 64GB (sm_87): 1024x1024 in 108.08s/img (38.77 tok/s, 4.00x vs baseline) with online FP8, Marlin W8A16, and InprocClient (44.61 GiB peak UMA)."
+    keywords: Nemotron, NVIDIA, Image Generation, vLLM, AGX Thor, AGX Orin
+    source: https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
+    source_author: NVIDIA
     support_pc: true
     support_mobile: true
     pc_screenshots:
