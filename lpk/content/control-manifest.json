@@ -1,0 +1,12 @@
+{
+  "schema": "model-host.control-manifest.v1",
+  "status": "staging",
+  "package": "cloud.lazycat.aipod.nemotron-labs-image-30b-a3b",
+  "version": "0.1.0",
+  "binaryName": "nemotron-image-lpk",
+  "binarySha256": "9f9b0578a27b3fdcf63b780604784dee6d595e0d7d6dfe8b2fe8bf26a8c126ef",
+  "size": 3049732,
+  "sha256": "17a542e33257090397775f96f81061a52c867793b0829df6ea4c542a3fef6e02",
+  "modelscopeUrl": "",
+  "huggingfaceUrl": ""
+}

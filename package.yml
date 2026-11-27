@@ -1,0 +1,13 @@
+package: cloud.lazycat.aipod.nemotron-labs-image-30b-a3b
+version: 0.1.5
+name: Nemotron-Labs-Image-30B-A3B
+description: NVIDIA Nemotron-Labs-Image-30B-A3B 本地自回归图像生成服务
+author: AI Pod
+license: https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B/blob/d7c2ba6a59a384080f0bdd5b1e846da03804cdd1/LICENSE
+locales:
+  zh:
+    name: Nemotron-Labs-Image-30B-A3B
+    description: 在 AGX Thor T5000 与 AGX Orin 64GB 上通过 vLLM 本地生成高质量图像
+  en:
+    name: Nemotron-Labs-Image-30B-A3B
+    description: Local autoregressive image generation on AGX Thor T5000 and AGX Orin 64GB via vLLM

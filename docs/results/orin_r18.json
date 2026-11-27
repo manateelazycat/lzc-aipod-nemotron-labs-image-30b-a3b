@@ -1,0 +1,49 @@
+{
+  "load_ms": 184983.56,
+  "runs": 3,
+  "warmup": 1,
+  "median_total_ms": 107795.71,
+  "median_generate_ms": 107400.49,
+  "median_decode_ms": 262.16,
+  "median_postprocess_ms": 130.83,
+  "median_gen_tps": 38.87,
+  "max_uma_used_gb": 43.61,
+  "samples": [
+    {
+      "total_ms": 107795.71,
+      "generate_ms": 107400.49,
+      "decode_ms": 262.16,
+      "postprocess_ms": 130.83,
+      "prompt_tokens": 77,
+      "generated_tokens": 4175,
+      "gen_tps": 38.87,
+      "png_bytes": 1465170,
+      "pixel_std": 65.72,
+      "uma_used_gb": 43.6
+    },
+    {
+      "total_ms": 107820.21,
+      "generate_ms": 107428.75,
+      "decode_ms": 261.15,
+      "postprocess_ms": 128.04,
+      "prompt_tokens": 77,
+      "generated_tokens": 4175,
+      "gen_tps": 38.86,
+      "png_bytes": 1465170,
+      "pixel_std": 65.72,
+      "uma_used_gb": 43.61
+    },
+    {
+      "total_ms": 107795.4,
+      "generate_ms": 107398.49,
+      "decode_ms": 262.49,
+      "postprocess_ms": 132.13,
+      "prompt_tokens": 77,
+      "generated_tokens": 4175,
+      "gen_tps": 38.87,
+      "png_bytes": 1465170,
+      "pixel_std": 65.72,
+      "uma_used_gb": 43.6
+    }
+  ]
+}

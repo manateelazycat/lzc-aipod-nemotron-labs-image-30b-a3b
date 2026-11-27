@@ -1,0 +1,11 @@
+{
+  "model": "nvidia/Nemotron-Labs-Image-30B-A3B",
+  "revision": "d7c2ba6a59a384080f0bdd5b1e846da03804cdd1",
+  "license_name": "NVIDIA License (NVIDIA OneWay Noncommercial License 22Mar2022)",
+  "license_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B/blob/d7c2ba6a59a384080f0bdd5b1e846da03804cdd1/LICENSE",
+  "redistribution_allowed": true,
+  "conditions": [
+    "Non-commercial research or evaluation use only (Section 3.3).",
+    "Must include complete copy of LICENSE and retain NOTICE/copyright/attribution notices (Section 3.1)."
+  ]
+}

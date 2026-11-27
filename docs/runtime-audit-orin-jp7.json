@@ -1,0 +1,17 @@
+{
+  "target": "thor",
+  "image": "local/nemotron-labs-image-30b-a3b-orin-jp7:0.1.0",
+  "imageId": "sha256:e5b7ecefc1cc8665e3df3d8edc2cbea77bc82dbaffd8f575649672e63b158554",
+  "configImageId": "sha256:e5b7ecefc1cc8665e3df3d8edc2cbea77bc82dbaffd8f575649672e63b158554",
+  "runtimeImageSha256": "6cd5db06e28e3fcdd8f2c73d427349c184413a25adedd6aaef9df91093e38f01",
+  "archiveName": "nemotron-labs-image-30b-a3b-orin-jp7-0.1.0.tar.gz",
+  "archiveSize": 8699449573,
+  "unpackedSize": 8753084928,
+  "layerCount": 2,
+  "leakedWeightsCount": 0,
+  "removedCaches": [
+    "root/.cache",
+    "opt/minimax-h3",
+    "workspace/vdn-h3"
+  ]
+}

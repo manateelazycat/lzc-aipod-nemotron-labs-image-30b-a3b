@@ -1,0 +1,40 @@
+# Replace the local screenshot paths with actual files, or use screenshot_pc_paths and screenshot_mobile_paths to reference uploaded screenshots.
+package: cloud.lazycat.aipod.nemotron-labs-image-30b-a3b
+primary_language: zh
+kind_ids: ''
+is_original: false
+locales:
+  zh:
+    id: 0
+    name: Nemotron-Labs-Image-30B-A3B
+    brief: 在 AGX Thor T5000 与 AGX Orin 64GB 上通过 vLLM 本地生成高质量图像
+    description: 在 AGX Thor T5000 与 AGX Orin 64GB 上通过 vLLM 本地生成高质量图像
+    keywords: ''
+    source: ''
+    source_author: AI Pod
+    support_pc: true
+    support_mobile: true
+    pc_screenshots:
+      - screens/pc-1.png
+      - screens/pc-2.png
+    mobile_screenshots:
+      - screens/mobile-1.png
+      - screens/mobile-2.png
+      - screens/mobile-3.png
+  en:
+    id: 0
+    name: Nemotron-Labs-Image-30B-A3B
+    brief: Local autoregressive image generation on AGX Thor T5000 and AGX Orin 64GB via vLLM
+    description: Local autoregressive image generation on AGX Thor T5000 and AGX Orin 64GB via vLLM
+    keywords: ''
+    source: ''
+    source_author: AI Pod
+    support_pc: true
+    support_mobile: true
+    pc_screenshots:
+      - screens/pc-1.png
+      - screens/pc-2.png
+    mobile_screenshots:
+      - screens/mobile-1.png
+      - screens/mobile-2.png
+      - screens/mobile-3.png

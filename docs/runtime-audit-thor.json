@@ -1,0 +1,13 @@
+{
+  "target": "thor",
+  "image": "local/nemotron-labs-image-30b-a3b-thor:0.1.0",
+  "imageId": "sha256:0f90bbad2ad64f4f748c47d8fed75b2c5bab2a7e08156b9eb4946ec785bdbdd4",
+  "configImageId": "sha256:0f90bbad2ad64f4f748c47d8fed75b2c5bab2a7e08156b9eb4946ec785bdbdd4",
+  "runtimeImageSha256": "4caaedf6bfba561f83cdf31be629e2159b233cbe034253fd873d813b651ad2d1",
+  "archiveName": "nemotron-labs-image-30b-a3b-thor-0.1.0.tar.gz",
+  "archiveSize": 7477056131,
+  "unpackedSize": 7502360064,
+  "layerCount": 2,
+  "leakedWeightsCount": 0,
+  "removedCaches": []
+}

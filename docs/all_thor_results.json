@@ -1,0 +1,4 @@
+  File "<string>", line 1
+    import glob, json, os; out={}; [out.__setitem__(os.path.basename(p), json.load(open(p))) for p in sorted(glob.glob(\/data/nemotron-image-work/results/*.json\))]; print(json.dumps(out))
+                                                                                                                        ^
+SyntaxError: unexpected character after line continuation character
