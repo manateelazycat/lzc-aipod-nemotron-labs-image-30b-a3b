@@ -1,5 +1,5 @@
 package: cloud.lazycat.aipod.nemotron-labs-image-30b-a3b
-version: 0.1.5
+version: 0.1.6
 name: Nemotron-Labs-Image-30B-A3B
 description: NVIDIA Nemotron-Labs-Image-30B-A3B 本地自回归图像生成服务
 author: AI Pod

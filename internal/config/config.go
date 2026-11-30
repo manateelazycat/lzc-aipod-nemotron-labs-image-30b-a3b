@@ -2,7 +2,7 @@ package config
 
 const (
 	PackageID            = "cloud.lazycat.aipod.nemotron-labs-image-30b-a3b"
-	Version              = "0.1.0"
+	Version              = "0.1.6"
 	PublicServiceName    = "Nemotron-Labs-Image-30B-A3B"
 	PublicModelID        = "Nemotron-Labs-Image-30B-A3B"
 	DefaultServiceName   = "nemotron-labs-image-30b-a3b"

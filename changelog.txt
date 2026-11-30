@@ -1,0 +1,4 @@
+0.1.6 (2026-11-30)
+- 支持仅下载部署（deployWithoutStart / autoStart=false）：权重与运行环境落盘校验后默认保持已停止状态，多模型并发部署互不抢占显存；按需启动时再检查冲突并拉起服务。
+- 完成 HuggingFace 与 ModelScope 双源运行镜像（Thor / Orin JP7）、模型权重及控制器包发布与锁定。
+- 修复主模型与图像分词器（Nemotron-Labs-Image-Tokenizer）`config.json` 同名覆盖冲突，将分词器独立挂载至 `/tokenizer`，优化健康检查探活，并放宽 Orin 64GB 冷启动健康检查与启动超时上限。

@@ -74,10 +74,14 @@ func BuildInferenceCompose(target string, rt RuntimeTargetManifest, groups []Mod
 	fmt.Fprintf(&out, "    entrypoint: %s\n", cmdJSON)
 
 	out.WriteString("    volumes:\n")
+	decoderDir := "/model/Nemotron-Labs-Image-Tokenizer"
 	for _, g := range groups {
 		targetPath := g.MountTarget
 		if targetPath == "" {
 			targetPath = "/" + g.Role
+		}
+		if g.Role == "tokenizer" {
+			decoderDir = targetPath
 		}
 		mountSpec, _ := json.Marshal(filepath.Join(modelRoot, g.Role) + ":" + targetPath + ":ro")
 		fmt.Fprintf(&out, "      - %s\n", mountSpec)
@@ -94,7 +98,7 @@ func BuildInferenceCompose(target string, rt RuntimeTargetManifest, groups []Mod
 	fmt.Fprintf(&out, "      PORT: %q\n", strconv.Itoa(config.DefaultAPIPort))
 	fmt.Fprintf(&out, "      NEMOTRON_IMAGE_MODEL_ID: %q\n", config.PublicModelID)
 	out.WriteString("      NEMOTRON_IMAGE_MODEL_DIR: \"/model\"\n")
-	out.WriteString("      NEMOTRON_IMAGE_DECODER_DIR: \"/model/Nemotron-Labs-Image-Tokenizer\"\n")
+	fmt.Fprintf(&out, "      NEMOTRON_IMAGE_DECODER_DIR: %q\n", decoderDir)
 	fmt.Fprintf(&out, "      NEMOTRON_MAX_MODEL_LEN: %q\n", strconv.Itoa(settings.ContextLength))
 	fmt.Fprintf(&out, "      NEMOTRON_MAX_NUM_SEQS: %q\n", strconv.Itoa(maxSeqs))
 	fmt.Fprintf(&out, "      NEMOTRON_MAX_NUM_BATCHED_TOKENS: %q\n", strconv.Itoa(maxBatched))
@@ -138,9 +142,9 @@ func BuildInferenceCompose(target string, rt RuntimeTargetManifest, groups []Mod
 		"import json,urllib.request; r=urllib.request.urlopen('http://127.0.0.1:%d/ready',timeout=5); assert r.status==200; d=json.load(urllib.request.urlopen('http://127.0.0.1:%d/v1/models',timeout=5)); assert any(m.get('id')=='%s' for m in d.get('data',[]))",
 		config.DefaultAPIPort, config.DefaultAPIPort, config.PublicModelID,
 	)
-	hcArgs := []string{"CMD", "python3", "-c", hcScript}
+	hcArgs := []string{"CMD", "python3", "-I", "-S", "-c", hcScript}
 	hcJSON, _ := json.Marshal(hcArgs)
-	fmt.Fprintf(&out, "    healthcheck:\n      test: %s\n      interval: 10s\n      timeout: 10s\n      retries: 18\n      start_period: 20m\n", hcJSON)
+	fmt.Fprintf(&out, "    healthcheck:\n      test: %s\n      interval: 10s\n      timeout: 10s\n      retries: 18\n      start_period: 60m\n", hcJSON)
 
 	return []byte(out.String()), nil
 }

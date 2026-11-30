@@ -1,6 +1,6 @@
 {
   "schema": "model-host.runtime-images.v1",
-  "status": "staging",
+  "status": "locked",
   "targets": {
     "thor": {
       "target": "thor",
@@ -17,7 +17,10 @@
         "architecture": "arm64",
         "gpuArchitecture": "sm110",
         "cudaVersion": "13.2",
-        "l4tPrefixes": ["38.4.", "39."]
+        "l4tPrefixes": [
+          "38.4.",
+          "39."
+        ]
       },
       "launchProfile": {
         "engine": "vllm",
@@ -41,7 +44,18 @@
           "TORCH_CUDNN_V8_API_ENABLED": "1"
         }
       },
-      "sources": {}
+      "sources": {
+        "huggingface": {
+          "repository": "manateelazycat/Nemotron-Labs-Image-30B-A3B",
+          "revision": "5e3fcb066e4484b077518454e35d69b2a7242d29",
+          "path": "runtime/nemotron-labs-image-30b-a3b-thor-0.1.0.tar.gz"
+        },
+        "modelscope": {
+          "repository": "manateelazycat/Nemotron-Labs-Image-30B-A3B",
+          "revision": "ae14d1012f2622386d8a94a128fa94128abc2d43",
+          "path": "runtime/nemotron-labs-image-30b-a3b-thor-0.1.0.tar.gz"
+        }
+      }
     },
     "orin-jp7": {
       "target": "orin-jp7",
@@ -58,7 +72,9 @@
         "architecture": "arm64",
         "gpuArchitecture": "sm87",
         "cudaVersion": "13.2",
-        "l4tPrefixes": ["39."]
+        "l4tPrefixes": [
+          "39."
+        ]
       },
       "launchProfile": {
         "engine": "vllm",
@@ -85,7 +101,18 @@
           "NEMOTRON_TEMP": "0.0"
         }
       },
-      "sources": {}
+      "sources": {
+        "huggingface": {
+          "repository": "manateelazycat/Nemotron-Labs-Image-30B-A3B",
+          "revision": "b397dd81a5931c0786d4faa5137682a406712cb2",
+          "path": "runtime/nemotron-labs-image-30b-a3b-orin-jp7-0.1.0.tar.gz"
+        },
+        "modelscope": {
+          "repository": "manateelazycat/Nemotron-Labs-Image-30B-A3B",
+          "revision": "ae14d1012f2622386d8a94a128fa94128abc2d43",
+          "path": "runtime/nemotron-labs-image-30b-a3b-orin-jp7-0.1.0.tar.gz"
+        }
+      }
     }
   }
 }

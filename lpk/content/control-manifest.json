@@ -1,12 +1,12 @@
 {
   "schema": "model-host.control-manifest.v1",
-  "status": "staging",
+  "status": "locked",
   "package": "cloud.lazycat.aipod.nemotron-labs-image-30b-a3b",
-  "version": "0.1.0",
+  "version": "0.1.6",
   "binaryName": "nemotron-image-lpk",
-  "binarySha256": "9f9b0578a27b3fdcf63b780604784dee6d595e0d7d6dfe8b2fe8bf26a8c126ef",
-  "size": 3049732,
-  "sha256": "17a542e33257090397775f96f81061a52c867793b0829df6ea4c542a3fef6e02",
-  "modelscopeUrl": "",
-  "huggingfaceUrl": ""
+  "binarySha256": "48cfbc33104158df08a5989b53c972ce367ef1b6ea93d0f39e4677c0de58c896",
+  "size": 3051357,
+  "sha256": "6208867e43ef55439219a23f439b53a00395c26f5c50fc01d4c83de7f9be0d2d",
+  "modelscopeUrl": "https://modelscope.cn/models/manateelazycat/Nemotron-Labs-Image-30B-A3B/resolve/8010e916700c293af6a335123b6a9007e7383511/control/0.1.6/6208867e43ef55439219a23f439b53a00395c26f5c50fc01d4c83de7f9be0d2d/nemotron-image-lpk-amd64-control.tar.gz",
+  "huggingfaceUrl": "https://huggingface.co/manateelazycat/Nemotron-Labs-Image-30B-A3B/resolve/3fc574ae649807601b1dfb4715bd01bd554ccb99/control/0.1.6/6208867e43ef55439219a23f439b53a00395c26f5c50fc01d4c83de7f9be0d2d/nemotron-image-lpk-amd64-control.tar.gz"
 }

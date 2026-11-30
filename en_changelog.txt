@@ -1,0 +1,4 @@
+0.1.6 (2026-11-30)
+- Support download-and-deploy without auto-start (deployWithoutStart / autoStart=false): leave deployments in stopped state after artifact/image preparation to avoid GPU memory contention during concurrent deployments.
+- Published and locked dual-source (HuggingFace + ModelScope) runtime images (Thor / Orin JP7), model weights, and controller bundle.
+- Fixed `config.json` collision between base model and Nemotron-Labs-Image-Tokenizer by mounting the tokenizer separately at `/tokenizer`, hardened container healthchecks, and extended Orin 64GB cold-start healthcheck/startup timeouts.

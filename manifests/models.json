@@ -1,6 +1,6 @@
 {
   "schema": "model-host.runtime-model-manifest.v1",
-  "status": "staging",
+  "status": "locked",
   "modelId": "Nemotron-Labs-Image-30B-A3B",
   "upstream": {
     "repository": "nvidia/Nemotron-Labs-Image-30B-A3B",
@@ -19,11 +19,15 @@
       "destination": "model",
       "mountTarget": "/model",
       "name": "Nemotron-Labs-Image-30B-A3B",
-      "estimatedBytes": 133193359086,
+      "estimatedBytes": 130558365487,
       "sources": {
         "huggingface": {
           "repository": "nvidia/Nemotron-Labs-Image-30B-A3B",
           "revision": "d7c2ba6a59a384080f0bdd5b1e846da03804cdd1"
+        },
+        "modelscope": {
+          "repository": "manateelazycat/Nemotron-Labs-Image-30B-A3B",
+          "revision": "ae14d1012f2622386d8a94a128fa94128abc2d43"
         }
       },
       "files": [
@@ -38,69 +42,9 @@
           "sha256": "45ce76fb12a837a7a83f7032e9bf99693696de160974687219188ed4fe0ffd6a"
         },
         {
-          "path": "Nemotron-Labs-Image-Tokenizer/config.json",
-          "size": 582,
-          "sha256": "5f225e2888d94520e57e6e23024b876710bec93cf534d483b4d06099f6cfb1d8"
-        },
-        {
-          "path": "Nemotron-Labs-Image-Tokenizer/configuration_l24sq_vit.py",
-          "size": 2217,
-          "sha256": "5b626a1d614a00a22ec9a24a609041adb102af258d922b038607f04973b12538"
-        },
-        {
-          "path": "Nemotron-Labs-Image-Tokenizer/model.safetensors",
-          "size": 2569713904,
-          "sha256": "1d94c3f77f601d7b2c8ccffe87a8851234fb12dd6f25d2070ababfaabedbbb95"
-        },
-        {
-          "path": "Nemotron-Labs-Image-Tokenizer/modeling_l24sq_vit.py",
-          "size": 31763,
-          "sha256": "0647a892dac0a33f4ccbba56612be90ffc34c2e2ec05922ea10ab6b4dbee2cd8"
-        },
-        {
           "path": "README.md",
           "size": 27668,
           "sha256": "eb2a245fc3524279db2e82fa152a835a21aba18756f208f3941c9e30e56850b1"
-        },
-        {
-          "path": "assets/harness-workflow.png",
-          "size": 167334,
-          "sha256": "8e1c917857d93a1f53d6c1d2adfc808041a6ba6c111dac75c2fa1573feffbe5d"
-        },
-        {
-          "path": "assets/nemotron-labs-visualcreation-showcase.gif",
-          "size": 9361307,
-          "sha256": "d53388de30a91bf91bc2ec21c3b8528d96709cadf09413cb851ee0d695fb8b38"
-        },
-        {
-          "path": "assets/nemotron-labs-visualcreation-under10mb.gif",
-          "size": 9647178,
-          "sha256": "4ec0006cbe56b24a3ecd4f74977b4df72668a44bff1c22733b11e1186897a194"
-        },
-        {
-          "path": "assets/nemotron-labs-visualcreation.gif",
-          "size": 19816727,
-          "sha256": "cbbc4a46a9083df36094d31d3aa141be40a10b556d990c48e4d7ad38287c4a67"
-        },
-        {
-          "path": "assets/paper-figure2.png",
-          "size": 3631169,
-          "sha256": "3888b62ee89f344af04f8756e66b973761492848965202476eaf3be1bc3547cc"
-        },
-        {
-          "path": "assets/paper-image-examples.jpg",
-          "size": 699272,
-          "sha256": "fcc76931c105f13f8989506b31b1aef031c83eb63e584f2105f07f2f626f45d7"
-        },
-        {
-          "path": "assets/paper-structured-examples.png",
-          "size": 601740,
-          "sha256": "517006e1e41427fa038fbbd091c809b06879bd37b1812ff370134c7938b80ea5"
-        },
-        {
-          "path": "assets/pixel-as-code-overview.png",
-          "size": 311250,
-          "sha256": "419aef851d8a7e2654d5e09f0bd48d7f32ab04a715a40d94c940758441a67a1e"
         },
         {
           "path": "chat_template.jinja",
@@ -298,11 +242,6 @@
           "sha256": "4d353ce6e8f495d043f2d8c5acd13496a84ba2b2d45da8279797a55f680309d9"
         },
         {
-          "path": "paper.pdf",
-          "size": 21009156,
-          "sha256": "59152c99e4384eca5e496de3919851f75980553b64d6d6448f8b6a0e4a07c2c1"
-        },
-        {
           "path": "special_tokens_map.json",
           "size": 102,
           "sha256": "c595139b6b94314f7b7dc35d7cb27899f383b0ea26ad3e2c7464fd7196d3ded1"
@@ -331,6 +270,51 @@
           "path": "unitron_extension_manifest.json",
           "size": 825,
           "sha256": "6cfbc6db60b2292f9084353fcf10fd3e7692e9ca60963f94bfde585ae807fcaa"
+        }
+      ]
+    },
+    {
+      "id": "thor-image-tokenizer",
+      "targets": [
+        "thor",
+        "orin-jp7",
+        "orin-jp6"
+      ],
+      "role": "tokenizer",
+      "destination": "tokenizer",
+      "mountTarget": "/tokenizer",
+      "name": "Nemotron-Labs-Image-Tokenizer",
+      "estimatedBytes": 2569748466,
+      "sources": {
+        "huggingface": {
+          "repository": "nvidia/Nemotron-Labs-Image-30B-A3B",
+          "revision": "d7c2ba6a59a384080f0bdd5b1e846da03804cdd1"
+        },
+        "modelscope": {
+          "repository": "manateelazycat/Nemotron-Labs-Image-30B-A3B",
+          "revision": "ae14d1012f2622386d8a94a128fa94128abc2d43"
+        }
+      },
+      "files": [
+        {
+          "path": "Nemotron-Labs-Image-Tokenizer/config.json",
+          "size": 582,
+          "sha256": "5f225e2888d94520e57e6e23024b876710bec93cf534d483b4d06099f6cfb1d8"
+        },
+        {
+          "path": "Nemotron-Labs-Image-Tokenizer/configuration_l24sq_vit.py",
+          "size": 2217,
+          "sha256": "5b626a1d614a00a22ec9a24a609041adb102af258d922b038607f04973b12538"
+        },
+        {
+          "path": "Nemotron-Labs-Image-Tokenizer/model.safetensors",
+          "size": 2569713904,
+          "sha256": "1d94c3f77f601d7b2c8ccffe87a8851234fb12dd6f25d2070ababfaabedbbb95"
+        },
+        {
+          "path": "Nemotron-Labs-Image-Tokenizer/modeling_l24sq_vit.py",
+          "size": 31763,
+          "sha256": "0647a892dac0a33f4ccbba56612be90ffc34c2e2ec05922ea10ab6b4dbee2cd8"
         }
       ]
     }

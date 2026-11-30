@@ -27,7 +27,7 @@ const (
 	ownershipRegisterTimeout  = 5 * time.Minute
 	memoryReleaseTimeout      = 120 * time.Second
 	memoryReleasePollInterval = 2 * time.Second
-	serviceStartupTimeout     = 40 * time.Minute
+	serviceStartupTimeout     = 100 * time.Minute
 	deploymentTimeout         = 12 * time.Hour
 
 	progressCheckStart        = 0
